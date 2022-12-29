@@ -9,5 +9,6 @@
   * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/date   
   * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/datetime-local  
 作業:
-- https://github.com/Uriel58/ws111a/wiki/render1.js
-- https://github.com/Uriel58/ws111a/wiki/schedule.js
+- https://github.com/Uriel58/ws111a/wiki/standard/render1.js
+- https://github.com/Uriel58/ws111a/wiki/standard/schedule.js
+用老師上面的程式碼加行事曆
