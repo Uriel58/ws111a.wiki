@@ -31,7 +31,9 @@ async function sqlcmd(ctx) {
   console.log('result=', result)
   ctx.response.type = 'application/json'
   ctx.response.body = result
+  
 }
+
 
 console.log('Server run at http://127.0.0.1:8000')
 await app.listen({ port: 8000 })
