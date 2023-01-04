@@ -32,8 +32,8 @@
    - 但絕對不能把複製或抄來的，假裝是原創來繳交。
 6. 請注意著作權問題，勿侵權！
 
-- https://github.com/Uriel58/ws111a/wiki/standard/render1.js
-- https://github.com/Uriel58/ws111a/wiki/standard/schedule.js
+- https://github.com/Uriel58/ws111a/wiki/standard/render1.js  
+- https://github.com/Uriel58/ws111a/wiki/standard/schedule.js  
 我只有做行事曆並顯示，其他的都是老師的程式碼
 
 
