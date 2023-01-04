@@ -1,153 +1,39 @@
-https://www.runoob.com/python3/python3-tutorial.html
+繳交截止時間：2023/01/8 (週日）23:59 截止
 
-https://kh-coding.blogspot.com/p/python-46.html?fbclid=IwAR1fGIL7Xvs4P8sINxyhm9aSjmW5EKUW415yJNiVPAfWWIdlCykCGd7IJew
+雛形：功能最簡單的可運作系統即可
 
-使用python3
+專案建議
 
-python(python2有些問題所以不用)
+1. 網誌系統 -- 參考 medium, wordpress, ...
+2. 留言板 -- 臉書陽春版, Twitter, ...
+3. 聊天系統 -- Line, Messenger, Telegram, ...
+4. 購物商場 -- 淘寶， momo, 露天 ...
+5. mail 收發 -- gmail, yahoo mail,
+   - 參考：https://github.com/manyuanrong/deno-smtp
+6. 搜尋引擎 -- google, bing, ...
+7. 個人網站，有 server 功能的（線上立即維護修改）
+8. 資料庫管理介面 (sqlite, postgresql, ...)
+9. 商店用 POS 系統
+10. 直播網站 -- Youtube, Facebook, .....
+11. 線上開課網站 -- coursera, udemy, ....
+12. 選課系統 -- 參考本校的選課系統
+13. 進銷存系統 -- SAP, odoo ...
+14. 線上遊戲 -- ??
+15. 其他應用 （自訂）
 
-輸出hello world
+務必一開始就聲明下列事項
 
-```
-#!/usr/bin/python3
- 
-print("Hello, World!")
-```
+1. 是否有複製或修改自別人的，複製的範圍等事項
+2. 若是原創，直接在開頭標明『本程式（本文）是原創』
+3. 把你的閱讀材料放在引用裡面
+   - 若有模仿請直接說模仿 （複製就直接寫複製，不能寫模仿）
+4. 沒寫就直接說沒寫，交出你有寫的範圍即可
+5. 如果沒有自己寫出來，寫閱讀心得或加上程式註解也勉強會有點分數
+   - 但絕對不能把複製或抄來的，假裝是原創來繳交。
+6. 請注意著作權問題，勿侵權！
 
-輸出你好，世界(並有中文支援)
-
-```
-#!/usr/bin/python
-# -*- coding: UTF-8 -*-
-
-print ("你好，世界")
-```
-
-
-
-```
-$ python               # 啟動交互式編程
-$ python test.py       # 執行test.py
-$ chmod +x test.py     # 腳本文件添加可執行權限
-$ ./test.py
-```
-
-# 語法
-
-可以同一行顯示多條語句，用;分開
-
-```
-print ( 'hello' ); print ( 'runoob' ); 
-```
-
-output:
-
-hello
-runoob 
-
-```
-語句中包含[], {} 或() 括號就不需要使用多行連接符
-ex:days = [ 'Monday' , 'Tuesday' , 'Wednesday' , 'Thursday' , 'Friday' ]
-單行註釋採用#開頭
-'''
-這是多行註釋，使用單引號。
-這是多行註釋，使用單引號。
-這是多行註釋，使用單引號。
-'''
-
-"""
-這是多行註釋，使用雙引號。
-這是多行註釋，使用雙引號。
-這是多行註釋，使用雙引號。
-"""
-```
-
-Python 保留字符
-
-| and      | exec    | not    |
-| -------- | ------- | ------ |
-| assert   | finally | or     |
-| break    | for     | pass   |
-| class    | from    | print  |
-| continue | global  | raise  |
-| def      | if      | return |
-| del      | import  | try    |
-| elif     | in      | while  |
-| else     | is      | with   |
-| except   | lambda  | yield  |
-
-test.py(if else):
-
-1. if
-2. elif
-3. else
-
-```
-if True :
-    print ( "Answer" )
-if False :
-    print ( "True" )
-else :
-    print ( "Answer" )
-    # 沒有嚴格縮進，在執行時會報錯
-  print ( "False" )
-```
-
-上面代表格是很重要，print ( "False" )需對齊(tab)
+- https://github.com/Uriel58/ws111a/wiki/standard/render1.js
+- https://github.com/Uriel58/ws111a/wiki/standard/schedule.js
+我只有做行事曆並顯示，其他的都是老師的程式碼
 
 
-
-```
-import sys ; x = 'runoob' ; sys . stdout . write ( x + '\n' ) 
-#output:
-runoob
-```
-
-
-
-```
-\n實現換行
-#!/usr/bin/python
-# -*- coding: UTF-8 -*-
-
-x = "a"
-y = "b"
-# 換行輸出
-print x
-print y
-
-print '---------'
-# 不換行輸出
-print x ,
-print y ,
-
-# 不換行輸出
-print x , y
-
-input ( "按下enter 鍵退出，其他任意鍵顯示...\n" )
-#可以輸入
-```
-
-
-
-# 變量
-
-設定變量
-
-```
-counter = 100 # 赋值整型变量
-miles = 1000.0 # 浮点型
-name = "John" # 字符串
-
-print (counter)
-print (miles)
-print (name)
-a = b = c = 1
-a , b , c = 1 , 2 , “約翰” 
-```
-
-1. Numbers（數字）
-2. String（字符串）
-3. List（列表）
-4. Tuple（元組）
-5. Dictionary（字典）
